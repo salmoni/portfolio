@@ -88,6 +88,43 @@ p {
   margin-bottom: 25px;
 }
 
+/* Case-study performance metrics */
+.stats-row {
+  padding-bottom: 0;
+  text-align: center;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.stat-label {
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.stat-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background-color: #198754;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.stat-chip-icon {
+  flex: 0 0 auto;
+}
+
 /* Keep case-card media and the text beneath it aligned within each row. */
 .case-card-image {
   display: block;
